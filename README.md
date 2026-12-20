@@ -157,9 +157,9 @@ Expected query result counts:
 
 **Project:** EventHive - Database Design & SQL Queries\
 **Database:** PostgreSQL
-<!-- -- GitHub link -->
+GitHub link
 https://github.com/Kamal-Hossain52625/eventhive-database
 
-<!-- video link -->
+video link
 https://drive.google.com/drive/folders/1Yt6wuwvZ2ae3qdmelMNGbkb99SYDoWdz?usp=drive_link
 # eventhive-database
