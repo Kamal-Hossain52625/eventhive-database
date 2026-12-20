@@ -153,9 +153,13 @@ Expected query result counts:
 -   Query 2: 2 rows
 -   Query 3: 2 rows
 -   Query 4: 3 rows
-
 ------------------------------------------------------------------------
 
 **Project:** EventHive - Database Design & SQL Queries\
 **Database:** PostgreSQL
+<!-- -- GitHub link -->
+https://github.com/Kamal-Hossain52625/eventhive-database
+
+<!-- video link -->
+https://drive.google.com/drive/folders/1Yt6wuwvZ2ae3qdmelMNGbkb99SYDoWdz?usp=drive_link
 # eventhive-database

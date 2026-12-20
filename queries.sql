@@ -73,8 +73,3 @@ HAVING COUNT(b.id) > 2
 ORDER BY revenue DESC, e.id ASC;
 
 
--- GitHub link
-https://github.com/Kamal-Hossain52625/eventhive-database
-
--- video link
-https://drive.google.com/drive/folders/1Yt6wuwvZ2ae3qdmelMNGbkb99SYDoWdz?usp=drive_link
